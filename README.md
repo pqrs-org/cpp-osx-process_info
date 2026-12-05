@@ -13,3 +13,11 @@ And then configure your project as follows:
 
 - Add `src/pqrs/osx/process_info/PQRSOSXProcessInfoImpl.swift`
 - Add `include/pqrs/osx/process_info/impl/Bridging-Header.h` as Bridging Header.
+
+## Refreshing vendored dependencies
+
+Run the following command from the repository root.
+
+```shell
+make -C vendor update
+```
